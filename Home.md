@@ -6,6 +6,6 @@ One solution to this problem is to combine a Trapezoidal section and rectangle s
 The change in shape resulted a total of 6 surfaces which other steel members can be connected and at the same time the ability to transfer load diagonally is maintained.
 ![YHS Solid](https://github.com/omytek/YHS-INFO/blob/main/YHS%20S1.png)
 
-The advantage of Y-section is not limited to number of surfaces for connection but increase in versatility to create other shapes when combining with other Y-section or steel profiles. The versatility will be elaborated further in subsequent sections.
+The advantage of Y-section is not limited to number of surfaces for connection but increase in versatility to create other shapes when combining with other Y-section or steel profiles. Y section versatility will be elaborated further in subsequent sections.
 
 
